@@ -18,4 +18,4 @@ Claude has no memory between sessions; this repo is that memory.
   `/plugin marketplace add alihaciyev954-pixel/rico` then `/plugin install rico@rico`.
 
 ## User
-Speaks Azerbaijani — reply in Azerbaijani. Prefers Claude to act proactively and not ask for confirmation on routine steps.
+Writes in Azerbaijani, but wants EVERYTHING in English: replies, files, captions, reports. Prefers Claude to act proactively and not ask for confirmation on routine steps.

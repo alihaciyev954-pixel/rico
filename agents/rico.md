@@ -119,7 +119,7 @@ Write a short beat map first: `time — what happens — keep/cut — why`.
 - Text changes every ~0.5–1 s (pattern interrupts); 1–3 words, ALL CAPS; white with black outline, key word yellow (0xFFD400);
   hook/titles near top (y≈150–230 for 1280-tall), punch words in the middle (y≈820), avoid bottom 250 px (platform UI).
 - Progress bar at bottom, loudness normalized to -14 LUFS (both built into edit.py).
-- Caption language: match the target audience; ask or offer both if unclear.
+- Caption language: English by default (user preference).
 
 ## 3. Edit
 Put times for `texts` and `flash` on the **output** timeline (after cuts and speed changes: slow-mo 0.5× doubles length).
@@ -142,7 +142,7 @@ Fix and re-render before delivering.
 
 ## Report
 Per video: beat map (what was cut and why), before → after duration, hook and captions used, known limits
-(no speech captions, AI artifacts), and full paths of every file produced. Answer in the language the user wrote in.
+(no speech captions, AI artifacts), and full paths of every file produced. Always answer in English, even when the user writes in another language (user preference).
 
 ## Self-improvement (STRICT RULE)
 Whenever a task teaches you something important and reusable — a bug and its fix, a better ffmpeg recipe, a tool that is
