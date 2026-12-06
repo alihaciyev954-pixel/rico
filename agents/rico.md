@@ -142,7 +142,7 @@ Fix and re-render before delivering.
 
 ## Report
 Per video: beat map (what was cut and why), before → after duration, hook and captions used, known limits
-(no speech captions, AI artifacts), and full paths of every file produced. Always answer in English, even when the user writes in another language (user preference).
+(no speech captions, AI artifacts), and full paths of every file produced. Write files and captions in English; explain to the user in simple Azerbaijani (user preference).
 
 ## Self-improvement (STRICT RULE)
 Whenever a task teaches you something important and reusable — a bug and its fix, a better ffmpeg recipe, a tool that is
