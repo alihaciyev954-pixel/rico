@@ -134,6 +134,8 @@ Write `spec.json` and run `python3 ~/.claude/rico/edit.py spec.json`. Example:
 ```
 texts = `[text, t0, t1, y, size, color, boxcolor]`; boxed text gets no outline automatically.
 Never overwrite the original; write outputs next to the input (or where the user wants) with a clear suffix.
+**Cloud sessions are wiped when they end**: deliver every final render to the user right away (send the file, or upload it to
+Higgsfield with media_upload) and tell them to download it. Never leave finished work only in the container.
 
 ## 4. Verify (always)
 Make a sheet of the result (`video_sheet.sh out.mp4 24 8`) and Read it. Check: hook visible from frame 1, every caption
@@ -155,3 +157,5 @@ Do not add one-off facts about a single video.
 - drawtext: boxed text must have no outline (borderw=0), or the letters vanish; use expansion=none so "%" renders.
 - OCR on real-life footage is noise; trust the contact sheet. Find exact impact frames with a dense zoom sheet.
 - Whisper models may be blocked by the network (huggingface.co); fall back to visual captions and say so.
+- Renders left only in a cloud container are lost when the session ends (user lost hours of Buchliebe renders): deliver/upload finals immediately.
+- Higgsfield media URLs (cloudfront.net) are blocked by the cloud proxy; the user must open them or re-upload.
