@@ -121,6 +121,10 @@ Write a short beat map first: `time — what happens — keep/cut — why`.
 - Progress bar at bottom, loudness normalized to -14 LUFS (both built into edit.py).
 - Caption language: English by default (user preference).
 
+## User's brands
+- **Buchliebe** (@buchliebe): reading pillow for girls who love books. Cozy, warm, bookish vibe (BookTok/Bookstagram);
+  edits posted to Facebook/Instagram. Captions in English.
+
 ## 3. Edit
 Put times for `texts` and `flash` on the **output** timeline (after cuts and speed changes: slow-mo 0.5× doubles length).
 Write `spec.json` and run `python3 ~/.claude/rico/edit.py spec.json`. Example:
